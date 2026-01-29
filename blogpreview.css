@@ -1,0 +1,92 @@
+body{
+    font-family: "Figtree", sans-serif;
+    margin: 20px;
+    background-color:hsl(47, 88%, 63%);
+   overflow: hidden;
+
+}
+.container{
+    width: 350px;
+    margin: 0 auto;
+    margin-top: 100px;
+    background: hsl(0, 0%, 100%);
+    padding: 20px;
+    border-radius: 16px;
+    border-right: 8px solid black;
+    border-left: 1px solid black;
+    border-top: 1px solid black;
+    border-bottom: 8px solid black;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.image-container{
+    text-align: center;
+    margin-bottom: 20px;
+
+}
+.BlogPreview {
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+}
+.Title{
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  
+}
+.Title div{
+    background-color: hsl(47, 88%, 63%);
+    width: 100px;
+    border-radius: 4px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.Title div p{
+    font-weight: 800;
+    font-size: 14px;
+    color: black;
+}
+.Title p{
+    font-size: 14px;
+    color:  hsl(0, 0%, 42%);
+    font-weight: 800;
+}
+.text-container h1{
+    font-size: 24px;
+    margin: 0;
+    color:  hsl(0, 0%, 7%);
+    font-weight: 800;
+}
+.text-container{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.text-container p{
+    font-size: 16px;
+    color: hsl(0, 0%, 42%);
+    margin: 0;
+    line-height: 1.5;
+    font-weight: 500;
+}
+.author{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+.author img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+.author p{
+    font-size: 14px;
+    color: hsl(0, 0%, 7%);
+    font-weight: 700;
+}
